@@ -1,3 +1,9 @@
+/* ==========================================================
+   Neuron Motion — navigasi per layar + kuis singkat
+   Rute (hash): #beranda · #materi/<id> · #kuis
+   ========================================================== */
+
+/* ---------- Data kuis ---------- */
 const questions = [
   {
     question: "Bagian otak yang bertugas mengoordinasikan gerak otot serta menjaga keseimbangan dan postur adalah …",
