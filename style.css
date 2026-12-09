@@ -100,9 +100,9 @@ main { min-height: 0; position: relative; }
 
 /* ---------- Beranda ---------- */
 .home {
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
   grid-template-rows: minmax(520px, 1fr) auto;
-  gap: 0 clamp(24px, 4vw, 64px);
+  gap: 0 clamp(16px, 2.5vw, 36px);
   padding: clamp(20px, 3.5vh, 44px) clamp(16px, 3vw, 40px) 0;
 }
 .home-text { display: flex; flex-direction: column; justify-content: center; min-height: 0; }
@@ -120,11 +120,21 @@ main { min-height: 0; position: relative; }
 
 .home-figures {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
-  gap: 16px;
-  align-items: stretch;
+  grid-template-columns: 1fr;
+  align-items: center;
   min-height: 0;
   padding-bottom: 8px;
+}
+.home-figures .plate {
+  width: 100%;
+  align-self: center;
+}
+.home-figures .plate img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  flex: none;
+  object-fit: contain;
 }
 .plate { display: flex; flex-direction: column; min-height: 0; }
 .plate img {
